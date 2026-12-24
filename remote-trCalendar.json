@@ -1,7 +1,7 @@
 {
   "Categories": [
     {
-      "TR": {
+      "TR MILADI ": {
         "image": [
           null,
           "https://i.ibb.co/9kv5W2SQ/TR01.png",
@@ -15,7 +15,19 @@
           "https://i.ibb.co/mVvHNdzz/TR09.png",
           "https://i.ibb.co/yFWVbDhK/TR10.png",
           "https://i.ibb.co/FLsSv7mG/TR11.png",
-          "https://i.ibb.co/GQBPyzkW/TR12.png"
+          "https://i.ibb.co/GQBPyzkW/TR12.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/01_Ocak_2027.png?updatedAt=1798149354105",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/02_Subat_2027.png?updatedAt=1798149354145",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/03_Mart_2027.png?updatedAt=1798149354612",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/04_Nisan_2027.png?updatedAt=1798149354204",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/05_Mayis_2027.png?updatedAt=1798149354774",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/06_Haziran_2027.png?updatedAt=1798149354690",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/07_Temmuz_2027.png?updatedAt=1798149354734",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/08_Agustos_2027.png?updatedAt=1798149354839",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/09_Eylul_2027.png?updatedAt=1798149354570",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/10_Ekim_2027.png?updatedAt=1798149354866",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/11_Kasim_2027.png?updatedAt=1798149354726",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/convert%20miladi/12_Aralik_2027.png?updatedAt=1798149354608"
         ],
         "logo": [
           "https://i.ibb.co/QvHcfQBZ/Month01.jpg",
@@ -29,9 +41,56 @@
           "https://i.ibb.co/FbM89gb5/Month09.jpg",
           "https://i.ibb.co/mVGrRZbm/Month10.jpg",
           "https://i.ibb.co/M5tYqQDZ/Month11.jpg",
-          "https://i.ibb.co/35bnSjtd/Month12.jpg"
+          "https://i.ibb.co/35bnSjtd/Month12.jpg",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month01.jpg?updatedAt=1798148680624",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month02.jpg?updatedAt=1798148681613",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month03.jpg?updatedAt=1798148681530",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month04.jpg?updatedAt=1798148681543",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month05.jpg?updatedAt=1798148681495",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month06.jpg?updatedAt=1798148681389",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month07.jpg?updatedAt=1798148681524",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month08.jpg?updatedAt=1798148681064",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month09.jpg?updatedAt=1798148681604",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month10.jpg?updatedAt=1798148681024",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month11.jpg?updatedAt=1798148681298",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/miladi/Month12.jpg?updatedAt=1798148681408"
         ],
-        "name": "Türkiye Takvimi"
+        "name": "Miladi takvim"
+      }
+    },
+
+    {
+      "TR HIJRI": {
+        "image": [
+          null,
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/01_Muharrem_1448.png?updatedAt=1798148953208",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/02_Safer_1448.png?updatedAt=1798148953288",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/03_Rebiulevvel_1448.png?updatedAt=1798148954153",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/04_Rebiulahir_1448.png?updatedAt=1798148953394",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/05_Cemaziyelevvel_1448.png?updatedAt=1798148954267",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/06_Cemaziyelahir_1448.png?updatedAt=1798148954137",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/07_Recep_1448.png?updatedAt=1798148953504",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/08_Saban_1448.png?updatedAt=1798148954043",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/09_Ramazan_1448.png?updatedAt=1798148953814",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/10_Sevval_1448.png?updatedAt=1798148954053",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/11_Zilkade_1448.png?updatedAt=1798148954225",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/convert%20hijri/12_Zilhicce_1448.png?updatedAt=1798148954180"
+        ],
+        "logo": [
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month01.jpg?updatedAt=1798148789865",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month02.jpg?updatedAt=1798148789954",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month03.jpg?updatedAt=1798148790793",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month04.jpg?updatedAt=1798148790060",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month05.jpg?updatedAt=1798148790578",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month06.jpg?updatedAt=1798148790170",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month07.jpg?updatedAt=1798148791132",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month08.jpg?updatedAt=1798148790616",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month09.jpg?updatedAt=1798148790462",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month10.jpg?updatedAt=1798148790943",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month11.jpg?updatedAt=1798148790728",
+          "https://ik.imagekit.io/aizodevassets/Calendars/trCalendar/hijri/Month12.jpg?updatedAt=1798148790732"
+        ],
+        "name": "Hicri Takvim"
       }
     }
   ],
