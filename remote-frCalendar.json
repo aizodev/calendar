@@ -13,7 +13,19 @@
 "https://i.ibb.co/LXxKc2qQ/fr09.jpg",
 "https://i.ibb.co/60yD76rf/fr10.jpg",
 "https://i.ibb.co/zHHWJ3Sx/fr11.jpg",
-"https://i.ibb.co/zhx8R0Kc/fr12.jpg"
+"https://i.ibb.co/zhx8R0Kc/fr12.jpg",
+        "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/01_Janvier_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/02_Fevrier_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/03_Mars_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/04_Avril_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/05_Mai_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/06_Juin_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/07_Juillet_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/08_Aout_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/09_Septembre_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/10_Octobre_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/11_Novembre_2027.png",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/convert%20fr/12_Decembre_2027.png"
       ],
       "logo" : ["https://i.ibb.co/TMWHBySQ/Month01.jpg",
 "https://i.ibb.co/JWN6T0s3/Month02.jpg",
@@ -26,8 +38,21 @@
 "https://i.ibb.co/bRHyV6hP/Month09.jpg",
 "https://i.ibb.co/qFmFGJ90/Month10.jpg",
 "https://i.ibb.co/Q3P3qzRD/Month11.jpg",
-"https://i.ibb.co/DH2qC6v3/Month12.jpg"],
-      "name" : "FR Calendar"
+"https://i.ibb.co/DH2qC6v3/Month12.jpg",
+      "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/1.png?updatedAt=1798151313973",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/2.png?updatedAt=1798151314784",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/3.png?updatedAt=1798151314884",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/4.png?updatedAt=1798151314733",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/5.png?updatedAt=1798151314473",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/6.png?updatedAt=1798151314818",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/7.png?updatedAt=1798151313828",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/8.png?updatedAt=1798151314997",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/9.png?updatedAt=1798151314787",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/10.png?updatedAt=1798151314970",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/11.png?updatedAt=1798151315028",
+          "https://ik.imagekit.io/aizodevassets/Calendars/frCalendar/12.png?updatedAt=1798151315032"
+      ],
+      "name" : "Calendrier islamique"
     }}
   ],
 
